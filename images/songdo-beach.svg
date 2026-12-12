@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="송도해수욕장 임시 그림: 바다 위를 지나는 케이블카와 해변">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfdbfe"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="780" cy="110" r="52" fill="#fde68a"/>
+  <path d="M0 250 Q120 200 240 240 T480 230 L480 330 L0 330 Z" fill="#93c5fd"/>
+  <rect y="300" width="960" height="140" fill="#2563eb"/>
+  <path d="M0 330 Q240 315 480 330 T960 330" stroke="#bfdbfe" stroke-width="4" fill="none" opacity=".7"/>
+  <path d="M0 375 Q240 360 480 375 T960 375" stroke="#bfdbfe" stroke-width="4" fill="none" opacity=".5"/>
+  <path d="M0 430 Q300 400 620 425 T960 420 L960 540 L0 540 Z" fill="#fef3c7"/>
+  <line x1="60" y1="150" x2="960" y2="260" stroke="#1e293b" stroke-width="3"/>
+  <line x1="540" y1="201" x2="540" y2="222" stroke="#1e293b" stroke-width="3"/>
+  <rect x="512" y="222" width="56" height="44" rx="8" fill="#1e40af"/>
+  <rect x="520" y="230" width="40" height="18" rx="3" fill="#eff6ff"/>
+  <rect x="24" y="466" width="300" height="52" rx="26" fill="#ffffff" opacity=".92"/>
+  <text x="48" y="500" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" fill="#1e293b">송도해수욕장 <tspan font-size="18" font-weight="400" fill="#64748b">· 임시 그림</tspan></text>
+</svg>
