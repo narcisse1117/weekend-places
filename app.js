@@ -5,6 +5,7 @@ const cardsEl = document.getElementById("cards");
 const statusEl = document.getElementById("status");
 const mapEl = document.getElementById("map");
 const mapNoteEl = document.getElementById("map-note");
+const indoorToggleEl = document.getElementById("indoor-toggle");
 
 const KOREA_VIEW = { center: [36.4, 127.9], zoom: 7 }; // 장소가 없을 때 보여 줄 전국 지도
 
@@ -12,9 +13,15 @@ let places = [];
 let map = null;
 let markerLayer = null;
 let shown = []; // 지금 화면에 있는 장소: { place, card, marker }
+let currentRegion = null;
+let indoorOnly = false; // '실내만' 버튼이 켜져 있는지
+
+// indoor 값이 없는 장소는 실내가 아닌 것으로 본다.
+const isIndoor = (place) => place.indoor === true;
 
 async function start() {
   setupMap();
+  setupIndoorToggle();
   try {
     const res = await fetch("data/places.json");
     if (!res.ok) throw new Error(res.status);
@@ -86,6 +93,24 @@ function fitToShown() {
   }
 }
 
+// ---------- '실내만' 버튼 ----------
+function setupIndoorToggle() {
+  indoorToggleEl.addEventListener("click", () => {
+    indoorOnly = !indoorOnly;
+    indoorToggleEl.setAttribute("aria-pressed", String(indoorOnly));
+    if (currentRegion) selectRegion(currentRegion);
+  });
+}
+
+function statusText(region, total, count) {
+  if (total === 0) return `${region} 여행지는 아직 준비 중이에요.`;
+  if (indoorOnly && count === 0) {
+    return `${region}에는 실내 장소가 아직 없어요. '실내만'을 끄면 ${total}곳을 모두 볼 수 있어요.`;
+  }
+  if (indoorOnly) return `${region}의 실내 장소 ${count}곳 (전체 ${total}곳) · 카드를 누르면 지도에서 보여 드려요`;
+  return `${region}에서 갈 만한 곳 ${count}곳 · 카드를 누르면 지도에서 보여 드려요`;
+}
+
 // ---------- 지역 버튼 ----------
 function drawRegionButtons(regions) {
   for (const region of regions) {
@@ -100,6 +125,7 @@ function drawRegionButtons(regions) {
 }
 
 function selectRegion(region) {
+  currentRegion = region;
   for (const btn of regionsEl.querySelectorAll("button")) {
     btn.setAttribute("aria-pressed", String(btn.dataset.region === region));
   }
@@ -108,10 +134,9 @@ function selectRegion(region) {
   if (markerLayer) markerLayer.clearLayers();
   shown = [];
 
-  const list = places.filter((p) => p.region === region);
-  statusEl.textContent = list.length === 0
-    ? `${region} 여행지는 아직 준비 중이에요.`
-    : `${region}에서 갈 만한 곳 ${list.length}곳 · 카드를 누르면 지도에서 보여 드려요`;
+  const inRegion = places.filter((p) => p.region === region);
+  const list = indoorOnly ? inRegion.filter(isIndoor) : inRegion;
+  statusEl.textContent = statusText(region, inRegion.length, list.length);
 
   list.forEach((place, i) => {
     const number = i + 1;
@@ -152,6 +177,12 @@ function makeCard(place, number) {
   kind.className = "kind";
   kind.textContent = place.kind;
   top.append(num, kind);
+  if (isIndoor(place)) {
+    const indoor = document.createElement("span");
+    indoor.className = "kind kind--indoor";
+    indoor.textContent = "실내";
+    top.append(indoor);
+  }
 
   const name = document.createElement("span");
   name.className = "card-name";

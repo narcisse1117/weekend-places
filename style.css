@@ -69,6 +69,33 @@ main {
   color: #fff;
 }
 
+/* ---------- '실내만' 버튼 (지역 버튼보다 작게, 같은 파란색 계열) ---------- */
+.filters {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.filter-toggle {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 6px 16px;
+  border: 2px solid var(--blue-line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--blue-dark);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.filter-toggle:hover { background: var(--blue-soft); }
+
+.filter-toggle[aria-pressed="true"] {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+  color: #fff;
+}
+
 .status {
   text-align: center;
   color: var(--muted);
@@ -171,6 +198,11 @@ main {
   color: var(--blue-dark);
 }
 
+.kind--indoor {
+  background: #fff;
+  border: 1px solid var(--blue-line);
+}
+
 .card-source {
   padding: 10px 18px;
   border-top: 1px solid var(--line);
@@ -217,6 +249,7 @@ main {
 
 /* ---------- 키보드 포커스 ---------- */
 .regions button:focus-visible,
+.filter-toggle:focus-visible,
 .card-main:focus-visible,
 .card-source:focus-visible {
   outline: 3px solid var(--blue-line);
