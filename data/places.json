@@ -207,6 +207,69 @@
       "lat": 37.0951,
       "lng": 127.4065,
       "source": "https://v.daum.net/v/ZopPvlWAEI"
+    },
+    {
+      "region": "제주도",
+      "name": "한라산",
+      "desc": "백록담을 품은 제주 한가운데 산",
+      "kind": "산",
+      "lat": 33.3614,
+      "lng": 126.5294,
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203"
+    },
+    {
+      "region": "제주도",
+      "name": "성산일출봉",
+      "desc": "바다 위로 솟은 해돋이 명소",
+      "kind": "봉우리",
+      "lat": 33.4589,
+      "lng": 126.9408,
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203"
+    },
+    {
+      "region": "제주도",
+      "name": "우도",
+      "desc": "배를 타고 건너가는 제주 동쪽 작은 섬",
+      "kind": "섬",
+      "lat": 33.5073,
+      "lng": 126.9550,
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203"
+    },
+    {
+      "region": "제주도",
+      "name": "비자림",
+      "desc": "오래된 비자나무가 모인 숲길",
+      "kind": "숲",
+      "lat": 33.4831,
+      "lng": 126.8062,
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203"
+    },
+    {
+      "region": "제주도",
+      "name": "만장굴",
+      "desc": "용암이 흘러 만든 긴 동굴",
+      "kind": "동굴",
+      "lat": 33.5283,
+      "lng": 126.7701,
+      "source": "https://ajoara7.tistory.com/17045984"
+    },
+    {
+      "region": "제주도",
+      "name": "협재해수욕장",
+      "desc": "맑은 바다가 펼쳐진 제주 서쪽 해변",
+      "kind": "바다",
+      "lat": 33.3942,
+      "lng": 126.2410,
+      "source": "https://viva100.com/article/20260504500522"
+    },
+    {
+      "region": "제주도",
+      "name": "천지연폭포",
+      "desc": "서귀포를 대표하는 숲속 폭포",
+      "kind": "폭포",
+      "lat": 33.2469,
+      "lng": 126.5545,
+      "source": "https://www.khan.co.kr/article/20111112103550A/"
     }
   ]
 }
