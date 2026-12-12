@@ -6,6 +6,8 @@
       "name": "경복궁",
       "desc": "조선 왕조의 법궁, 서울 대표 궁궐",
       "kind": "궁궐",
+      "lat": 37.5796,
+      "lng": 126.9770,
       "source": "https://mediahub.seoul.go.kr/archives/2013628"
     },
     {
@@ -13,6 +15,8 @@
       "name": "북촌한옥마을",
       "desc": "궁궐 사이 전통 한옥이 모인 골목",
       "kind": "마을",
+      "lat": 37.5826,
+      "lng": 126.9831,
       "source": "https://mediahub.seoul.go.kr/archives/2013628"
     },
     {
@@ -20,6 +24,8 @@
       "name": "북한산",
       "desc": "서울 북쪽에 솟은 바위산, 등산 명소",
       "kind": "산",
+      "lat": 37.6588,
+      "lng": 126.9779,
       "source": "https://v.daum.net/v/tXXb2qDxQe"
     },
     {
@@ -27,6 +33,8 @@
       "name": "국립중앙박물관",
       "desc": "한국 역사와 문화재를 한눈에 보는 곳",
       "kind": "박물관",
+      "lat": 37.5239,
+      "lng": 126.9803,
       "source": "https://www.wikitree.co.kr/articles/1022222"
     },
     {
@@ -34,6 +42,8 @@
       "name": "N서울타워",
       "desc": "남산 위 전망대에서 서울 전경 감상",
       "kind": "전망대",
+      "lat": 37.5512,
+      "lng": 126.9882,
       "source": "https://www.wikitree.co.kr/articles/1022222"
     },
     {
@@ -41,6 +51,8 @@
       "name": "해운대해수욕장",
       "desc": "부산을 대표하는 넓은 백사장 해변",
       "kind": "바다",
+      "lat": 35.1587,
+      "lng": 129.1604,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -48,6 +60,8 @@
       "name": "태종대",
       "desc": "해안 절벽과 등대가 있는 산책 명소",
       "kind": "해안",
+      "lat": 35.0532,
+      "lng": 129.0870,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -55,6 +69,8 @@
       "name": "감천문화마을",
       "desc": "산비탈에 알록달록한 집이 모인 마을",
       "kind": "마을",
+      "lat": 35.0975,
+      "lng": 129.0106,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -62,6 +78,8 @@
       "name": "송도해수욕장",
       "desc": "도심 가까이 있는 오래된 해수욕장",
       "kind": "바다",
+      "lat": 35.0758,
+      "lng": 129.0170,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -69,6 +87,8 @@
       "name": "자갈치시장",
       "desc": "바닷가에 자리한 부산 대표 수산시장",
       "kind": "시장",
+      "lat": 35.0966,
+      "lng": 129.0306,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -76,6 +96,8 @@
       "name": "국립해양박물관",
       "desc": "바다와 해양 역사를 배우는 박물관",
       "kind": "박물관",
+      "lat": 35.0786,
+      "lng": 129.0802,
       "source": "https://www.yugacrew.com/crewletter/busan-places-to-visit"
     },
     {
@@ -83,6 +105,8 @@
       "name": "경포해변",
       "desc": "경포호 옆 강릉 대표 해수욕장",
       "kind": "바다",
+      "lat": 37.8055,
+      "lng": 128.9083,
       "source": "https://v.daum.net/v/BNW6Wxo953"
     },
     {
@@ -90,6 +114,8 @@
       "name": "오죽헌",
       "desc": "신사임당과 율곡 이이가 살던 옛집",
       "kind": "고택",
+      "lat": 37.7792,
+      "lng": 128.8781,
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
     },
     {
@@ -97,6 +123,8 @@
       "name": "안목해변",
       "desc": "커피거리와 함께 즐기는 바다",
       "kind": "바다",
+      "lat": 37.7720,
+      "lng": 128.9478,
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
     },
     {
@@ -104,6 +132,8 @@
       "name": "주문진항",
       "desc": "싱싱한 해산물로 유명한 항구",
       "kind": "항구",
+      "lat": 37.8916,
+      "lng": 128.8297,
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
     },
     {
@@ -111,6 +141,8 @@
       "name": "정동진",
       "desc": "바다와 가장 가까운 기차역이 있는 해변",
       "kind": "바다",
+      "lat": 37.6910,
+      "lng": 129.0343,
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
     }
   ]
