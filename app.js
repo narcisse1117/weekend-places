@@ -124,6 +124,7 @@ function selectRegion(region) {
       marker.on("click", () => activate(i, { fromMap: true }));
     }
     card.querySelector(".card-main").addEventListener("click", () => activate(i, { fromMap: false }));
+    card.querySelector(".card-photo img")?.addEventListener("click", () => activate(i, { fromMap: false }));
     shown.push({ place, card, marker });
   });
 
@@ -170,8 +171,53 @@ function makeCard(place, number) {
   link.rel = "noopener noreferrer";
   link.textContent = "참고 자료 보기 ↗";
 
+  const photo = makePhoto(place);
+  if (photo) card.append(photo);
   card.append(main, link);
   return card;
+}
+
+// ---------- 카드 사진 ----------
+// 위키미디어 공용 사진이면 그 파일 설명 페이지(저작자·이용 조건)를 출처로 연결한다.
+function commonsPage(url) {
+  const m = url.match(/^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/?#]+)/);
+  return m ? `https://commons.wikimedia.org/wiki/File:${m[1]}` : null;
+}
+
+function makePhoto(place) {
+  if (!place.image) return null;
+
+  const figure = document.createElement("figure");
+  figure.className = "card-photo";
+
+  const img = document.createElement("img");
+  img.src = place.image;
+  img.alt = place.name;
+  img.loading = "lazy";
+  img.decoding = "async";
+  // 사진을 못 불러오면 사진 칸을 통째로 빼서 사진 없는 카드 모양으로 둔다.
+  img.addEventListener("error", () => figure.remove());
+  figure.append(img);
+
+  const page = commonsPage(place.image);
+  const isSketch = place.image.startsWith("images/");
+  if (page || isSketch) {
+    const credit = document.createElement("figcaption");
+    credit.className = "photo-credit";
+    if (page) {
+      const a = document.createElement("a");
+      a.href = page;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = "사진 출처 ↗";
+      a.setAttribute("aria-label", `${place.name} 사진의 출처와 이용 조건 보기`);
+      credit.append(a);
+    } else {
+      credit.textContent = "임시 그림";
+    }
+    figure.append(credit);
+  }
+  return figure;
 }
 
 // ---------- 카드 ↔ 지도 강조 ----------

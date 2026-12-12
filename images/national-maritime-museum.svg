@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="국립해양박물관 임시 그림: 바닷가의 물결 모양 건물과 닻">
+  <rect width="960" height="540" fill="#eff6ff"/>
+  <rect y="360" width="960" height="180" fill="#2563eb"/>
+  <path d="M0 390 Q120 375 240 390 T480 390 T720 390 T960 390" stroke="#bfdbfe" stroke-width="4" fill="none" opacity=".7"/>
+  <path d="M0 440 Q120 425 240 440 T480 440 T720 440 T960 440" stroke="#bfdbfe" stroke-width="4" fill="none" opacity=".5"/>
+  <path d="M200 360 L200 220 Q330 140 470 210 Q610 140 760 220 L760 360 Z" fill="#1e40af"/>
+  <path d="M200 220 Q330 140 470 210 Q610 140 760 220" stroke="#93c5fd" stroke-width="10" fill="none"/>
+  <g fill="#bfdbfe">
+    <rect x="240" y="260" width="60" height="70" rx="4"/>
+    <rect x="320" y="260" width="60" height="70" rx="4"/>
+    <rect x="580" y="260" width="60" height="70" rx="4"/>
+    <rect x="660" y="260" width="60" height="70" rx="4"/>
+  </g>
+  <g transform="translate(480 290)" stroke="#eff6ff" stroke-width="8" fill="none" stroke-linecap="round">
+    <circle cx="0" cy="-42" r="10"/>
+    <line x1="0" y1="-32" x2="0" y2="40"/>
+    <line x1="-22" y1="-14" x2="22" y2="-14"/>
+    <path d="M-34 12 Q-30 44 0 44 Q30 44 34 12"/>
+  </g>
+  <rect x="24" y="466" width="330" height="52" rx="26" fill="#ffffff" opacity=".92"/>
+  <text x="48" y="500" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" fill="#1e293b">국립해양박물관 <tspan font-size="18" font-weight="400" fill="#64748b">· 임시 그림</tspan></text>
+</svg>

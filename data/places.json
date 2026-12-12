@@ -8,7 +8,8 @@
       "kind": "궁궐",
       "lat": 37.5796,
       "lng": 126.9770,
-      "source": "https://mediahub.seoul.go.kr/archives/2013628"
+      "source": "https://mediahub.seoul.go.kr/archives/2013628",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
     },
     {
       "region": "서울",
@@ -17,7 +18,8 @@
       "kind": "마을",
       "lat": 37.5826,
       "lng": 126.9831,
-      "source": "https://mediahub.seoul.go.kr/archives/2013628"
+      "source": "https://mediahub.seoul.go.kr/archives/2013628",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg/960px-Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg"
     },
     {
       "region": "서울",
@@ -26,7 +28,8 @@
       "kind": "산",
       "lat": 37.6588,
       "lng": 126.9779,
-      "source": "https://v.daum.net/v/tXXb2qDxQe"
+      "source": "https://v.daum.net/v/tXXb2qDxQe",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Insoo_peak.jpg/960px-Insoo_peak.jpg"
     },
     {
       "region": "서울",
@@ -35,7 +38,8 @@
       "kind": "박물관",
       "lat": 37.5239,
       "lng": 126.9803,
-      "source": "https://www.wikitree.co.kr/articles/1022222"
+      "source": "https://www.wikitree.co.kr/articles/1022222",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/960px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg"
     },
     {
       "region": "서울",
@@ -44,7 +48,8 @@
       "kind": "전망대",
       "lat": 37.5512,
       "lng": 126.9882,
-      "source": "https://www.wikitree.co.kr/articles/1022222"
+      "source": "https://www.wikitree.co.kr/articles/1022222",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Seoul_Tower_%284394893276%29.jpg"
     },
     {
       "region": "부산",
@@ -53,7 +58,8 @@
       "kind": "바다",
       "lat": 35.1587,
       "lng": 129.1604,
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/960px-Haeundae_Beach_in_Busan.jpg"
     },
     {
       "region": "부산",
@@ -62,7 +68,8 @@
       "kind": "해안",
       "lat": 35.0532,
       "lng": 129.0870,
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/960px-Korea-Busan-Taejongdae-03.jpg"
     },
     {
       "region": "부산",
@@ -71,7 +78,8 @@
       "kind": "마을",
       "lat": 35.0975,
       "lng": 129.0106,
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg/960px-Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg"
     },
     {
       "region": "부산",
@@ -80,7 +88,8 @@
       "kind": "바다",
       "lat": 35.0758,
       "lng": 129.0170,
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "images/songdo-beach.svg"
     },
     {
       "region": "부산",
@@ -89,7 +98,8 @@
       "kind": "시장",
       "lat": 35.0966,
       "lng": 129.0306,
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jagalchi_Market_20200523_019.jpg/960px-Jagalchi_Market_20200523_019.jpg"
     },
     {
       "region": "부산",
@@ -98,7 +108,8 @@
       "kind": "박물관",
       "lat": 35.0786,
       "lng": 129.0802,
-      "source": "https://www.yugacrew.com/crewletter/busan-places-to-visit"
+      "source": "https://www.yugacrew.com/crewletter/busan-places-to-visit",
+      "image": "images/national-maritime-museum.svg"
     },
     {
       "region": "강릉",
@@ -107,7 +118,8 @@
       "kind": "바다",
       "lat": 37.8055,
       "lng": 128.9083,
-      "source": "https://v.daum.net/v/BNW6Wxo953"
+      "source": "https://v.daum.net/v/BNW6Wxo953",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%EA%B2%BD%ED%8F%AC%ED%95%B4%EB%B3%80.jpg/960px-%EA%B2%BD%ED%8F%AC%ED%95%B4%EB%B3%80.jpg"
     },
     {
       "region": "강릉",
@@ -116,7 +128,8 @@
       "kind": "고택",
       "lat": 37.7792,
       "lng": 128.8781,
-      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
+      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ojukheon_sarangchae.jpg/960px-Ojukheon_sarangchae.jpg"
     },
     {
       "region": "강릉",
@@ -125,7 +138,8 @@
       "kind": "바다",
       "lat": 37.7720,
       "lng": 128.9478,
-      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg"
     },
     {
       "region": "강릉",
@@ -134,7 +148,8 @@
       "kind": "항구",
       "lat": 37.8916,
       "lng": 128.8297,
-      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Jumunjin_Harbor_20220501_003.jpg/960px-Jumunjin_Harbor_20220501_003.jpg"
     },
     {
       "region": "강릉",
@@ -143,7 +158,8 @@
       "kind": "바다",
       "lat": 37.6910,
       "lng": 129.0343,
-      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
+      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Korail_Class_9000_Jeongdongjin.jpg/960px-Korail_Class_9000_Jeongdongjin.jpg"
     },
     {
       "region": "용인",
@@ -152,7 +168,8 @@
       "kind": "놀이공원",
       "lat": 37.2920,
       "lng": 127.2026,
-      "source": "https://viva100.com/article/20261022501307"
+      "source": "https://viva100.com/article/20261022501307",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C_%EA%B4%80%EB%9E%8C%EC%B0%A8_%EC%A0%95%EC%9B%90_2025.jpg/960px-%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C_%EA%B4%80%EB%9E%8C%EC%B0%A8_%EC%A0%95%EC%9B%90_2025.jpg"
     },
     {
       "region": "용인",
@@ -161,7 +178,8 @@
       "kind": "민속촌",
       "lat": 37.2595,
       "lng": 127.1210,
-      "source": "https://v.daum.net/v/ZopPvlWAEI"
+      "source": "https://v.daum.net/v/ZopPvlWAEI",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/TightropewalkerKoreanFolkVillage.jpg"
     },
     {
       "region": "용인",
@@ -170,7 +188,8 @@
       "kind": "미술관",
       "lat": 37.2945,
       "lng": 127.1916,
-      "source": "https://v.daum.net/v/ZopPvlWAEI"
+      "source": "https://v.daum.net/v/ZopPvlWAEI",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hoammuseum.jpg/960px-Hoammuseum.jpg"
     },
     {
       "region": "용인",
@@ -179,7 +198,8 @@
       "kind": "미술관",
       "lat": 37.2691,
       "lng": 127.1106,
-      "source": "https://www.trvlogue.com/ko/yongin-baeknamjune-art-center-review"
+      "source": "https://www.trvlogue.com/ko/yongin-baeknamjune-art-center-review",
+      "image": "images/paiknamjune-artcenter.svg"
     },
     {
       "region": "용인",
@@ -188,7 +208,8 @@
       "kind": "사찰",
       "lat": 37.1939,
       "lng": 127.2780,
-      "source": "https://www.telltrip.com/domestic-travel/%EC%97%AC%EA%B8%B0-%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC-%EB%A7%9E%EC%95%84-%ED%95%B4%EC%99%B8-%EA%B0%99%EC%9D%80-%EC%9D%B4%EC%83%89%EC%A0%81%EC%9D%B8-%ED%92%8D%EA%B2%BD%EC%9D%B4-%EA%B0%80%EB%93%9D/"
+      "source": "https://www.telltrip.com/domestic-travel/%EC%97%AC%EA%B8%B0-%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC-%EB%A7%9E%EC%95%84-%ED%95%B4%EC%99%B8-%EA%B0%99%EC%9D%80-%EC%9D%B4%EC%83%89%EC%A0%81%EC%9D%B8-%ED%92%8D%EA%B2%BD%EC%9D%B4-%EA%B0%80%EB%93%9D/",
+      "image": "images/wawoojeongsa.svg"
     },
     {
       "region": "용인",
@@ -197,7 +218,8 @@
       "kind": "숲",
       "lat": 37.3141,
       "lng": 127.2688,
-      "source": "https://www.telltrip.com/domestic-travel/%EC%97%AC%EA%B8%B0-%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC-%EB%A7%9E%EC%95%84-%ED%95%B4%EC%99%B8-%EA%B0%99%EC%9D%80-%EC%9D%B4%EC%83%89%EC%A0%81%EC%9D%B8-%ED%92%8D%EA%B2%BD%EC%9D%B4-%EA%B0%80%EB%93%9D/"
+      "source": "https://www.telltrip.com/domestic-travel/%EC%97%AC%EA%B8%B0-%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC-%EB%A7%9E%EC%95%84-%ED%95%B4%EC%99%B8-%EA%B0%99%EC%9D%80-%EC%9D%B4%EC%83%89%EC%A0%81%EC%9D%B8-%ED%92%8D%EA%B2%BD%EC%9D%B4-%EA%B0%80%EB%93%9D/",
+      "image": "images/yongin-forest.svg"
     },
     {
       "region": "용인",
@@ -206,7 +228,8 @@
       "kind": "식물원",
       "lat": 37.0951,
       "lng": 127.4065,
-      "source": "https://v.daum.net/v/ZopPvlWAEI"
+      "source": "https://v.daum.net/v/ZopPvlWAEI",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%ED%95%9C%ED%83%9D%EC%8B%9D%EB%AC%BC%EC%9B%90.jpg"
     },
     {
       "region": "제주도",
@@ -215,7 +238,8 @@
       "kind": "산",
       "lat": 33.3614,
       "lng": 126.5294,
-      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203"
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg/960px-KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg"
     },
     {
       "region": "제주도",
@@ -224,7 +248,8 @@
       "kind": "봉우리",
       "lat": 33.4589,
       "lng": 126.9408,
-      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203"
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg/960px-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg"
     },
     {
       "region": "제주도",
@@ -233,7 +258,8 @@
       "kind": "섬",
       "lat": 33.5073,
       "lng": 126.9550,
-      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203"
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
+      "image": "images/udo.svg"
     },
     {
       "region": "제주도",
@@ -242,7 +268,8 @@
       "kind": "숲",
       "lat": 33.4831,
       "lng": 126.8062,
-      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203"
+      "source": "https://www.twig24.com/news/travel-news/2025/01/20/20250120500203",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bijarim_Forest.jpg/960px-Bijarim_Forest.jpg"
     },
     {
       "region": "제주도",
@@ -251,7 +278,8 @@
       "kind": "동굴",
       "lat": 33.5283,
       "lng": 126.7701,
-      "source": "https://ajoara7.tistory.com/17045984"
+      "source": "https://ajoara7.tistory.com/17045984",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%EB%A7%8C%EC%9E%A5%EA%B5%B4_%2824%29.jpg/960px-%EB%A7%8C%EC%9E%A5%EA%B5%B4_%2824%29.jpg"
     },
     {
       "region": "제주도",
@@ -260,7 +288,8 @@
       "kind": "바다",
       "lat": 33.3942,
       "lng": 126.2410,
-      "source": "https://viva100.com/article/20260504500522"
+      "source": "https://viva100.com/article/20260504500522",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/960px-Hyeopjae.jpg"
     },
     {
       "region": "제주도",
@@ -269,7 +298,8 @@
       "kind": "폭포",
       "lat": 33.2469,
       "lng": 126.5545,
-      "source": "https://www.khan.co.kr/article/20111112103550A/"
+      "source": "https://www.khan.co.kr/article/20111112103550A/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg/960px-Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg"
     }
   ]
 }

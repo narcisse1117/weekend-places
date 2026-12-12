@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="백남준아트센터 임시 그림: 여러 대의 TV 화면으로 만든 미디어아트">
+  <rect width="960" height="540" fill="#1e293b"/>
+  <g transform="translate(250 60)">
+    <g fill="#334155">
+      <rect x="0" y="0" width="140" height="110" rx="12"/>
+      <rect x="160" y="0" width="140" height="110" rx="12"/>
+      <rect x="320" y="0" width="140" height="110" rx="12"/>
+      <rect x="0" y="130" width="140" height="110" rx="12"/>
+      <rect x="160" y="130" width="140" height="110" rx="12"/>
+      <rect x="320" y="130" width="140" height="110" rx="12"/>
+      <rect x="0" y="260" width="140" height="110" rx="12"/>
+      <rect x="160" y="260" width="140" height="110" rx="12"/>
+      <rect x="320" y="260" width="140" height="110" rx="12"/>
+    </g>
+    <rect x="14" y="14" width="112" height="82" rx="8" fill="#2563eb"/>
+    <rect x="174" y="14" width="112" height="82" rx="8" fill="#f472b6"/>
+    <rect x="334" y="14" width="112" height="82" rx="8" fill="#facc15"/>
+    <rect x="14" y="144" width="112" height="82" rx="8" fill="#22d3ee"/>
+    <rect x="174" y="144" width="112" height="82" rx="8" fill="#eff6ff"/>
+    <rect x="334" y="144" width="112" height="82" rx="8" fill="#a78bfa"/>
+    <rect x="14" y="274" width="112" height="82" rx="8" fill="#facc15"/>
+    <rect x="174" y="274" width="112" height="82" rx="8" fill="#2563eb"/>
+    <rect x="334" y="274" width="112" height="82" rx="8" fill="#f472b6"/>
+    <g stroke="#1e293b" stroke-width="6" opacity=".25">
+      <line x1="14" y1="40" x2="126" y2="40"/>
+      <line x1="174" y1="70" x2="286" y2="70"/>
+      <line x1="334" y1="170" x2="446" y2="170"/>
+      <line x1="14" y1="300" x2="126" y2="300"/>
+    </g>
+  </g>
+  <rect x="24" y="466" width="330" height="52" rx="26" fill="#ffffff" opacity=".92"/>
+  <text x="48" y="500" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" fill="#1e293b">백남준아트센터 <tspan font-size="18" font-weight="400" fill="#64748b">· 임시 그림</tspan></text>
+</svg>

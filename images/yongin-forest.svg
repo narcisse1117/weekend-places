@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="용인자연휴양림 임시 그림: 숲속 산책길과 텐트">
+  <rect width="960" height="540" fill="#eff6ff"/>
+  <path d="M0 300 Q240 220 480 280 T960 260 L960 540 L0 540 Z" fill="#bbf7d0"/>
+  <path d="M0 360 Q300 320 560 360 T960 350 L960 540 L0 540 Z" fill="#86efac"/>
+  <path d="M420 540 Q470 440 520 400 Q560 370 600 360 L640 362 Q590 380 560 410 Q520 450 520 540 Z" fill="#fef3c7"/>
+  <g fill="#15803d">
+    <path d="M90 360 L150 180 L210 360 Z"/>
+    <path d="M190 380 L260 150 L330 380 Z"/>
+    <path d="M680 370 L740 170 L800 370 Z"/>
+    <path d="M790 380 L850 200 L910 380 Z"/>
+  </g>
+  <g fill="#166534">
+    <path d="M30 400 L80 250 L130 400 Z"/>
+    <path d="M860 420 L910 270 L960 420 Z"/>
+  </g>
+  <g fill="#78350f">
+    <rect x="144" y="360" width="12" height="26"/>
+    <rect x="254" y="380" width="12" height="26"/>
+    <rect x="734" y="370" width="12" height="26"/>
+    <rect x="844" y="380" width="12" height="26"/>
+  </g>
+  <g transform="translate(330 440)">
+    <path d="M-80 40 L0 -60 L80 40 Z" fill="#2563eb"/>
+    <path d="M-20 40 L0 -10 L20 40 Z" fill="#1e40af"/>
+  </g>
+  <rect x="24" y="466" width="330" height="52" rx="26" fill="#ffffff" opacity=".92"/>
+  <text x="48" y="500" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" fill="#1e293b">용인자연휴양림 <tspan font-size="18" font-weight="400" fill="#64748b">· 임시 그림</tspan></text>
+</svg>
