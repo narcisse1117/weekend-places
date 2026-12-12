@@ -1,5 +1,5 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주도"],
+  "regions": ["서울", "부산", "강릉", "용인", "제주도"],
   "places": [
     {
       "region": "서울",
@@ -144,6 +144,69 @@
       "lat": 37.6910,
       "lng": 129.0343,
       "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
+    },
+    {
+      "region": "용인",
+      "name": "에버랜드",
+      "desc": "용인 하면 떠오르는 대형 테마파크",
+      "kind": "놀이공원",
+      "lat": 37.2920,
+      "lng": 127.2026,
+      "source": "https://viva100.com/article/20261022501307"
+    },
+    {
+      "region": "용인",
+      "name": "한국민속촌",
+      "desc": "조선 시대 가옥과 생활문화를 재현한 곳",
+      "kind": "민속촌",
+      "lat": 37.2595,
+      "lng": 127.1210,
+      "source": "https://v.daum.net/v/ZopPvlWAEI"
+    },
+    {
+      "region": "용인",
+      "name": "호암미술관",
+      "desc": "전통정원 희원으로도 유명한 미술관",
+      "kind": "미술관",
+      "lat": 37.2945,
+      "lng": 127.1916,
+      "source": "https://v.daum.net/v/ZopPvlWAEI"
+    },
+    {
+      "region": "용인",
+      "name": "백남준아트센터",
+      "desc": "백남준의 미디어아트를 만나는 미술관",
+      "kind": "미술관",
+      "lat": 37.2691,
+      "lng": 127.1106,
+      "source": "https://www.trvlogue.com/ko/yongin-baeknamjune-art-center-review"
+    },
+    {
+      "region": "용인",
+      "name": "와우정사",
+      "desc": "거대한 불상과 각국 불상이 있는 사찰",
+      "kind": "사찰",
+      "lat": 37.1939,
+      "lng": 127.2780,
+      "source": "https://www.telltrip.com/domestic-travel/%EC%97%AC%EA%B8%B0-%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC-%EB%A7%9E%EC%95%84-%ED%95%B4%EC%99%B8-%EA%B0%99%EC%9D%80-%EC%9D%B4%EC%83%89%EC%A0%81%EC%9D%B8-%ED%92%8D%EA%B2%BD%EC%9D%B4-%EA%B0%80%EB%93%9D/"
+    },
+    {
+      "region": "용인",
+      "name": "용인자연휴양림",
+      "desc": "숲 산책과 캠핑을 즐기는 휴양림",
+      "kind": "숲",
+      "lat": 37.3141,
+      "lng": 127.2688,
+      "source": "https://www.telltrip.com/domestic-travel/%EC%97%AC%EA%B8%B0-%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC-%EB%A7%9E%EC%95%84-%ED%95%B4%EC%99%B8-%EA%B0%99%EC%9D%80-%EC%9D%B4%EC%83%89%EC%A0%81%EC%9D%B8-%ED%92%8D%EA%B2%BD%EC%9D%B4-%EA%B0%80%EB%93%9D/"
+    },
+    {
+      "region": "용인",
+      "name": "한택식물원",
+      "desc": "세계 각국 식물이 모인 대형 식물원",
+      "kind": "식물원",
+      "lat": 37.0951,
+      "lng": 127.4065,
+      "source": "https://v.daum.net/v/ZopPvlWAEI"
     }
   ]
 }
